@@ -18,7 +18,7 @@ title: Trip Note # the main title
 
 tagline: 여행 정보를 기록하는 노트 # it will display as the subtitle
 
-description: >- # used by seo meta and the atom feed
+description: 여행 코스, 명소 티켓, 숙소 정보를 알기 쉽게 정리하는 여행 가이드 블로그입니다. >- # used by seo meta and the atom feed
   A minimal, responsive and feature-rich Jekyll theme for technical writing.
 
 # Fill in the protocol & hostname for your site.
