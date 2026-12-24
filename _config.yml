@@ -14,9 +14,9 @@ timezone:
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Investment Note # the main title
+title: Trip Note # the main title
 
-tagline: 경제/주식 정보를 기록하는 투자 노트 # it will display as the subtitle
+tagline: 여행 정보를 기록하는 노트 # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   A minimal, responsive and feature-rich Jekyll theme for technical writing.
